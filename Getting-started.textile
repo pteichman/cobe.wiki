@@ -1,6 +1,6 @@
 h1. Installation
 
-Cobe uses Python setuptools for distribution and installation. This means that installation can be as simple as:
+Cobe uses Python setuptools for distribution and installation. It is distributed via the "Python Package Index":http://pypi.python.org/pypi/cobe/1.0.5 which means that installation can be as simple as:
 
 @$ easy_install cobe@
 
@@ -35,3 +35,9 @@ h2. Learning larger amounts of text
 Interacting directly with the console is fine, but Cobe's reply quality really picks up after it has learned a few thousand lines. The command-line tool includes a command that loops over a text file, learning each line:
 
 @$ cobe learn <text file>@
+
+h2. Built in IRC bot
+
+If you have the "Twisted":http://twistedmatrix.com/ framework installed, Cobe comes with an IRC bot. It learns all the text said on a specified server and channel. When spoken to directly, the bot will reply.
+
+@$ cobe irc-client -s <irc server hostname> -c "#channel"
