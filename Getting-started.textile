@@ -1,0 +1,37 @@
+h1. Installation
+
+Cobe uses Python setuptools for distribution and installation. This means that installation can be as simple as:
+
+@$ easy_install cobe@
+
+If you don't have @easy_install@, you can download the latest version of Cobe and run its install target directly:
+
+@$ ./setup.py install@
+
+h1. Starter concepts
+
+Cobe's data file is called a "brain". This is where it stores statistical information about the text it has learned and some basic information about how the brain was first configured. The brain contains two N-order Markov chains, one trained in a forward direction and one in reverse. By default, these are 5th order (the same as MegaHAL). The order is configurable at brain creation time.
+
+You can train the brain with text using the @cobe learn@ command or using the @Brain.learn()@ API. You can get it to reply by interacting with @cobe console@ or the @Brain.reply()@ API.
+
+h1. The @cobe@ command
+
+Cobe comes with a command line tool that can be used to interact with a brain. It's a script with subcommands, which will be familiar to anyone used to CVS-style usage.
+
+h2. Quick start
+
+@$ cobe console@
+
+Running the console command with no arguments opens the brain found in @cobe.brain@ in the current directory (initializing it if it doesn't exist). This command loops forever, training the brain with a line of input from the user and then replying to that line.
+
+The brain in this example has been trained using "sample data from Wikipedia":http://blog.afterthedeadline.com/2009/12/04/generating-a-plain-text-corpus-from-wikipedia/
+
+bc. $ cobe console
+> good morning!
+Anthracite is a good friend of Penelope (Kristin Wiig).
+
+h2. Learning larger amounts of text
+
+Interacting directly with the console is fine, but Cobe's reply quality really picks up after it has learned a few thousand lines. The command-line tool includes a command that loops over a text file, learning each line:
+
+@$ cobe learn <text file>@
