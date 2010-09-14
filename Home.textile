@@ -6,6 +6,12 @@ Cobe is your robot pal, a metal friend.
 
 *Release History*
 
+__1.1.0__ -- 2010-06-08
+
+* This version includes a schema change, hence the bump in minor version. It will upgrade existing brains automatically to the new schema.
+* Major performance improvements. This version is twice as fast, able to generate 110% more replies in its 0.5s time slice.
+* Quality improvements. We now prefer rarer pivot words when constructing replies. Between this and the performance changes (faster replies mean more chances for high scores), reply scores are increased by 30% on average.
+
 __1.0.5__ -- 2010-06-01
 
 * Add an irc client, using the Twisted framework as an optional dependency. The client is only enabled if Twisted is installed.
