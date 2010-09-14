@@ -1,4 +1,6 @@
-Welcome to the [cobe] wiki!
+Cobe is a Markov chain based text generator. It provides a command line learning/replying interface, an IRC client, and a low-level API for writing your own text generation tools. It uses SQLite as its data store.
+
+Cobe is your robot pal, a metal friend.
 
 *Release History*
 
