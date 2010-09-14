@@ -2,6 +2,8 @@ Cobe is a Markov chain based text generator. It provides a command line learning
 
 Cobe is your robot pal, a metal friend.
 
+[[Getting started]] with Cobe.
+
 *Release History*
 
 __1.0.5__ -- 2010-06-01
