@@ -1,1 +1,42 @@
 Welcome to the [cobe] wiki!
+
+*Release History*
+
+__1.0.5__ -- 2010-06-01
+
+* Add an irc client, using the Twisted framework as an optional dependency. The client is only enabled if Twisted is installed.
+
+__1.0.4__ -- 2010-05-08
+
+* Fix a crash when attempting to reply with an empty brain
+
+__1.0.3__ -- 2010-05-08
+
+* Reply quality: generate a single random context if we don't recognize any words in the input, and loop generating/scoring replies from that. We were generating many more random contexts before, and reply quality suffered (subjectively) as very long replies would often score higher.
+* Add an --only-nick argument to "cobe learn-irc-log", for learning only the things one person has said
+* Tokenize https urls as a single token in the Cobe tokenizer
+* Bug fix: don't force capitalization of replies in "cobe console"
+* Bug fix: use Python's Unicode tables to determine whether a token is a word (was ASCII alpha-only). This greatly improves output with languages that use non-ASCII characters.
+* Support instatrace for logging performance statistics
+
+__1.0.2__ -- 2010-04-17
+
+* Reply quality: evaluate the surprise of replies even if we don't recognize any words in the input
+
+__1.0.1__ -- 2010-03-27
+
+* Ignore invalid UTF-8 characters
+* Support --megahal argument to "cobe init" for creating MegaHAL-like brains
+* Use argparse for command line parsing
+
+__1.0__ -- 2010-03-15
+
+* Performance improvements
+* Code cleanup and API stabilization
+
+__0.5__ -- 2010-03-13
+
+* Support learning and replying with arbitrary order Markov chains (default 5)
+* MegaHAL 9.x compatible tokenizer (case insensitive, whitespace preserving)
+* Cobe tokenizer (case sensitive, strips whitespace between tokens)
+* MegaHAL-style scoring (maximize "surprise")
