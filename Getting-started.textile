@@ -40,4 +40,4 @@ h2. Built in IRC bot
 
 If you have the "Twisted":http://twistedmatrix.com/ framework installed, Cobe comes with an IRC bot. It learns all the text said on a specified server and channel. When spoken to directly, the bot will reply.
 
-@$ cobe irc-client -s <irc server hostname> -c "#channel"
+@$ cobe irc-client -s <irc server hostname> -c "#channel"@
