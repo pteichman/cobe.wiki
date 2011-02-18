@@ -41,3 +41,23 @@ h2. Built in IRC bot
 If you have the "Twisted":http://twistedmatrix.com/ framework installed, Cobe comes with an IRC bot. It learns all the text said on a specified server and channel. When spoken to directly, the bot will reply.
 
 @$ cobe irc-client -s <irc server hostname> -c "#channel"@
+
+h2. Simple API
+
+You can find the main API documentation via pydoc (@pydoc cobe.Brain@), but there are three steps for simple usage:
+
+1. Create a Brain object, passing the filename you'd like to use. This will be created if it doesn't exist.
+2. Learn some text using @Brain.learn@, which takes the string to learn.
+3. Generate replies with @Brain.reply@, which takes a string that seeds the reply.
+
+```python
+#!/usr/bin/env python
+from cobe.brain import Brain
+
+b = Brain("cobe.brain")
+b.learn("This is the only thing I know!")
+print b.reply("Hello cobe")
+```
+
+This yields:
+<pre>user@host:~ $ python cobe-example.py</pre><pre>This is the only thing I know!</pre>
