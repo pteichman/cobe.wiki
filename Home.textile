@@ -6,6 +6,20 @@ Cobe is your robot pal, a metal friend.
 
 *Release History*
 
+__1.2.0__ -- 2011-05-03
+
+* Support stemming, as described in "Cobe Learns English":http://teichman.org/blog/2011/05/singularity.html This optional feature allows Cobe to change word sense and capitalization when replying to an individual token.
+
+__1.1.2__ -- 2010-06-23
+
+* Include the COPYING file in the tarball distribution.
+
+__1.1.1__ -- 2010-06-23
+
+* Minor tokenizer improvements. Consider dash and apostrophe as either word or non-word tokens.
+* Accept any protocol in the tokenizer's URL detection regex.
+* Minor improvements to learning speed.
+
 __1.1.0__ -- 2010-06-08
 
 * This version includes a schema change, hence the bump in minor version. It will upgrade existing brains automatically to the new schema.
