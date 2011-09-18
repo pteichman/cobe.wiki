@@ -8,7 +8,7 @@ Cobe is your robot pal, a metal friend.
 
 __1.2.0__ -- 2011-05-03
 
-* Support stemming, as described in "Cobe Learns English":http://teichman.org/blog/2011/05/singularity.html This optional feature allows Cobe to change word sense and capitalization when replying to an individual token.
+* Support stemming, as described in "Cobe Learns English.":http://teichman.org/blog/2011/05/singularity.html This optional feature allows Cobe to change word sense and capitalization when replying to an individual token.
 
 __1.1.2__ -- 2010-06-23
 
