@@ -6,6 +6,11 @@ Cobe is your robot pal, a metal friend.
 
 *Release History*
 
+__2.0.1__ -- 2011-09-22
+
+* Add an IdentityScorer that exactly matches the input tokens, and use it to discourage identical input and reply.
+* Fix a tokenizer bug. If exactly two punctuation characters were found together, like ":(", they were tokenized as two items. Now they're tokenized as one.
+
 __2.0.0__ -- 2011-09-19
 
 * Major architecture changes. You will need to start with a new brain file from scratch. Introduce a new graph-based data model and flexible scoring options. See "Cobe 2.0":http://teichman.org/blog/2011/09/cobe-2.0.html
