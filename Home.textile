@@ -6,6 +6,16 @@ Cobe is your robot pal, a metal friend.
 
 *Release History*
 
+__2.0.2__ -- 2011-11-02
+
+Bug fixes and performance improvements. No new features.
+
+* Fix two rare reply quality issues. Disallow empty replies and replies with leading or trailing spaces.
+* Re-enable stemming during batch learning, which broke with 2.0.0.
+* Make the irc client reconnect automatically.
+* Widespread performance improvements, particularly with batch learning.
+* Remove the redundant tokens_text index.
+
 __2.0.1__ -- 2011-09-22
 
 * Add an IdentityScorer that exactly matches the input tokens, and use it to discourage identical input and reply.
