@@ -6,6 +6,10 @@ Cobe is your robot pal, a metal friend.
 
 *Release History*
 
+__2.0.4__ -- 2012-05-28
+
+* The fix for python-irclib installation in 2.0.3 worked in testing but not once cobe was on PyPI. This version fixes that problem, pointing cobe's setup.py at "this mirror":https://github.com/pteichman/python-irclib/downloads of the pristine python-irclib source.
+
 __2.0.3__ -- 2012-05-28
 
 * Bump the python-irclib requirement to its latest version, 0.4.8
