@@ -6,6 +6,14 @@ Cobe is your robot pal, a metal friend.
 
 *Release History*
 
+__2.0.3__ -- 2012-05-28
+
+* Bump the python-irclib requirement to its latest version, 0.4.8
+* Add an explicit URL for python-irclib to fix cobe installation from PyPI
+* Normalize common smile/frown emoticons to :) & :(. This takes effect rarely in practice, since cobe only pivots on punctuation if no words are present in the input.
+* Add a log handler for the IRC client that logs to a secondary channel.
+* Disable caching in SQLite, which can cause performance issues with cobe's usage patterns. Since SQLite doesn't pin its cache pages in memory, its cache can be swapped to disk even if the underlying data is in RAM in the operating system's file cache.
+
 __2.0.2__ -- 2011-11-02
 
 Bug fixes and performance improvements. No new features.
