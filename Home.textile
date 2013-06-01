@@ -8,7 +8,7 @@ Cobe is your robot pal, a metal friend.
 
 __2.1.0__ -- 2013-06-01
 
-* This version introduces a minor API change, an optional max_len argument to Brain.reply() that limits replies to a specified number of characters.
+* This version introduces a minor API change, an optional @max_len@ argument to Brain.reply() that limits replies to a specified number of characters.
 
 __2.0.4__ -- 2012-05-28
 
