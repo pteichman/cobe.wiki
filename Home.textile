@@ -8,7 +8,11 @@ Cobe is your robot pal, a metal friend.
 
 __2.1.0__ -- 2013-06-01
 
-* This version introduces a minor API change, an optional @max_len@ argument to Brain.reply() that limits replies to a specified number of characters. When using this, cobe's default scorer tends to prefer shorter replies than you might like. Consider boosting scores of longer replies: @brain.scorer.add_scorer(2.0, scoring.LengthScorer())@
+This version introduces two minor API changes for @Brain.reply()@:
+
+* An optional @loop_ms@ argument for specifying how long cobe should spend generating random replies.
+
+* An optional @max_len@ argument that limits replies to a specified number of characters. When using this, cobe's default scorer tends to prefer shorter replies than you might like. Consider boosting scores of longer replies: @brain.scorer.add_scorer(2.0, scoring.LengthScorer())@
 
 __2.0.4__ -- 2012-05-28
 
