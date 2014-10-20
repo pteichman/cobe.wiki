@@ -6,6 +6,12 @@ Cobe is your robot pal, a metal friend.
 
 *Release History*
 
+__2.1.1__ -- 2014-10-20
+
+This is a minor update to pull in current versions of the irc and PyStemmer dependencies; it fixes installation from PyPI.
+
+* The irc client now falls back on Latin-1 encoding if invalid UTF-8 is input.
+
 __2.1.0__ -- 2013-06-01
 
 This version introduces two minor API changes for @Brain.reply()@:
