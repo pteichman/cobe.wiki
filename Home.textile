@@ -6,6 +6,10 @@ Cobe is your robot pal, a metal friend.
 
 *Release History*
 
+__3.0.1__ -- 2020-11-24
+
+This release updates the irc bot to work with irc==19.0.1.
+
 __3.0.0__ -- 2020-05-05
 
 This is a rough port to Python 3.
